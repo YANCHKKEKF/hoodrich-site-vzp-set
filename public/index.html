@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010"><title>HOODRICH — SPORTlK</title>
+<link rel="stylesheet" href="/style.css"></head><body>
+<div class="grain"></div>
+<header><a class="logo" href="#home">HOOD<span>RICH</span></a>
+<nav><a class="active" href="#home">ГЛАВНАЯ</a><a href="#stats">СТАТИСТИКА</a><a href="#players">СОСТАВ</a><a href="#battles">БОИ</a><a href="#clothes">ОДЕЖДА ВЗП</a></nav>
+<div class="live"><i></i> CHILIAD / SPORTlK</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><p class="redline">GTA 5 ROLEPLAY · FAMILY DATABASE</p><h1>HOOD<span>RICH</span></h1><p class="tagline">СВОИ ПРАВИЛА. СВОЯ ТЕРРИТОРИЯ.</p><a class="outline" href="#stats">ОТКРЫТЬ СТАТИСТИКУ ↘</a></div>
+<div class="hero-foot"><span>FAMILY: SPORTlK</span><span>SERVER: CHILIAD</span><span id="lastSync">SYNC: ОЖИДАНИЕ</span></div></section>
+<section class="content" id="stats"><p class="redline">01 / PERFORMANCE</p><h2>СТАТИСТИКА <em>СЕМЬИ</em></h2><div class="statusline" id="syncMessage">Загрузка данных...</div>
+<div class="cards">
+<article><label>РЕЙТИНГ</label><strong id="rating">—</strong></article>
+<article><label>БОИ</label><strong id="battlesCount">—</strong></article>
+<article><label>ПОБЕДЫ</label><strong id="wins">—</strong></article>
+<article><label>ПОРАЖЕНИЯ</label><strong id="losses">—</strong></article>
+<article><label>WINRATE</label><strong id="winrate">—</strong></article>
+<article><label>ИГРОКИ</label><strong id="playersCount">—</strong></article>
+</div><p class="hint">Показаны только данные, реально полученные из подключённого источника. Прочерки означают, что поле пока не предоставлено.</p>
+</section>
+<section class="content" id="players"><p class="redline">02 / ROSTER</p><h2>СОСТАВ <em>СЕМЬИ</em></h2><div class="toolbar"><input id="playerSearch" placeholder="ПОИСК ИГРОКА..."><span id="playersInfo">0 PLAYERS</span></div><div class="tablebox"><table><thead><tr><th>#</th><th>ИГРОК</th><th>СТАТУС</th><th>СТАТИСТИКА</th></tr></thead><tbody id="playersTable"><tr><td colspan="4" class="empty">НЕТ ПОДКЛЮЧЁННЫХ ДАННЫХ</td></tr></tbody></table></div></section>
+<section class="content" id="battles"><p class="redline">03 / BATTLE LOG</p><h2>ИСТОРИЯ <em>БОЁВ</em></h2><div class="tablebox"><table><thead><tr><th>ДАТА</th><th>СОПЕРНИК</th><th>ТИП</th><th>РЕЗУЛЬТАТ</th></tr></thead><tbody id="battlesTable"><tr><td colspan="4" class="empty">НЕТ ПОДКЛЮЧЁННЫХ ДАННЫХ</td></tr></tbody></table></div></section>
+
+<section class="content clothes-section" id="clothes">
+<p class="redline">04 / VZP CLOTHING</p>
+<h2>ОДЕЖДА <em>ВЗП</em></h2>
+<p class="clothes-intro">КОМПЛЕКТ HOODRICH · ПОТЯНИ МЫШЬЮ, ЧТОБЫ ОСМОТРЕТЬ СО ВСЕХ СТОРОН</p>
+<div class="clothes-layout">
+  <div class="viewer-shell">
+    <div class="viewer-grid"></div>
+    <div class="garment-stage" id="garmentStage" aria-label="Вращаемая 3D-презентация комплекта одежды">
+      <div class="garment-model" id="garmentModel">
+        <div class="hanger" aria-hidden="true"><span class="hanger-hook"></span><span class="hanger-bar"></span></div>
+        <img class="shirt-item" src="https://wiki.gta5rp.com/_next/image?url=https%3A%2F%2Ffiles3.gta5rp.com%2FClothes512%2Fm_11_1189_0.png&amp;w=640&amp;q=75" alt="Футболка GTA5RP на вешалке" draggable="false">
+        <img class="pants-item" src="https://wiki.gta5rp.com/_next/image?url=https%3A%2F%2Ffiles3.gta5rp.com%2FClothes512%2Fm_4_82_4.png&amp;w=640&amp;q=75" alt="Штаны GTA5RP" draggable="false">
+        <div class="model-shadow"></div>
+      </div>
+    </div>
+    <div class="viewer-caption"><span>HOODRICH / SET 001</span><span id="rotationValue">ROTATION 000°</span></div>
+  </div>
+  <aside class="clothes-info">
+    <span class="item-index">SET / 001</span>
+    <h3>HOODRICH<br><em>UNIFORM</em></h3>
+    <p>Футболка размещена на вешалке, штаны — ниже, как на невидимом манекене. Вращай комплект, чтобы рассмотреть его под разными углами.</p>
+    <div class="clothes-controls"><button type="button" id="turnLeft" aria-label="Повернуть влево">↶</button><button type="button" id="turnRight" aria-label="Повернуть вправо">↷</button><button type="button" id="resetView">СБРОСИТЬ</button></div>
+    <div class="drag-note"><i></i> DRAG TO ROTATE</div>
+    <a class="wiki-link" href="https://wiki.gta5rp.com/clothes?id=puirkfggwa" target="_blank" rel="noopener">ФУТБОЛКА В КАТАЛОГЕ ↗</a>
+    <a class="wiki-link" href="https://wiki.gta5rp.com/clothes?id=1r2x6v0tjlb" target="_blank" rel="noopener">ШТАНЫ В КАТАЛОГЕ ↗</a>
+  </aside>
+</div>
+</section>
+
+</main><footer><span>© HOODRICH FAMILY</span><span>UNOFFICIAL COMMUNITY PROJECT</span><a href="https://vzpstats.com/f/chiliad/SPORTlK" target="_blank" rel="noopener">VZP PROFILE ↗</a></footer>
+<script src="/app.js"></script></body></html>

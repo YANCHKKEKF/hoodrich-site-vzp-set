@@ -1,0 +1,12 @@
+{
+  "name": "hoodrich-family-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HOODRICH family dashboard with VZP Stats sync adapter",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "sync": "node sync.js"
+  },
+  "engines": { "node": ">=20" }
+}

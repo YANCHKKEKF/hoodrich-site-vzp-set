@@ -1,0 +1,13 @@
+{
+  "family": "SPORTlK",
+  "server": "Chiliad",
+  "source": "VZP Stats",
+  "sourceUrl": "https://vzpstats.com/f/chiliad/SPORTlK",
+  "updatedAt": null,
+  "syncStatus": "awaiting_api_confirmation",
+  "message": "Сайт работает. Автоматическая синхронизация включится после подтверждения VZP API или разрешённого источника данных.",
+  "metrics": {},
+  "players": [],
+  "battles": [],
+  "history": []
+}
